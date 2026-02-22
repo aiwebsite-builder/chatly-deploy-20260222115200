@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom font or variables if needed, otherwise Tailwind defaults are fine */
+/* For a coffee shop, we might want a slightly warmer sans-serif */
+html {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.bg-warm-beige {
+  background-color: #FAF8F5; /* A very light, warm beige */
+}
+
+.text-brand-brown {
+  color: #6F4E37; /* Rich coffee brown */
+}
+
+.border-brand-brown {
+  border-color: #6F4E37;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-[#6F4E37] rounded-xl shadow-md transition-all duration-300 ease-out hover:bg-[#5A402D] hover:shadow-lg hover:-translate-y-1;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-[#6F4E37] border-2 border-[#6F4E37] rounded-xl transition-all duration-300 ease-out hover:bg-[#6F4E37] hover:text-white hover:shadow-md hover:-translate-y-1;
+}
